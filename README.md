@@ -2,6 +2,14 @@
 
 Front web em React + TypeScript + Tailwind CSS, empacotado com Vite.
 
+## Triagem com dados fictícios e API simulada · 45 s
+
+Acompanhe um atendimento desde a seleção do paciente e da prioridade até a conclusão. Os filtros permitem conferir quem está aguardando e quem assumiu o atendimento.
+
+[![Triagem fictícia passando pelos estados de espera, atendimento e conclusão.](https://raw.githubusercontent.com/felipexxxxx/felipexxxxx/main/demos/healthsys/preview.webp)](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/healthsys/demo.mp4)
+
+[Baixar vídeo em MP4](https://github.com/felipexxxxx/felipexxxxx/raw/refs/heads/main/demos/healthsys/demo.mp4) · [Ver demonstração e fontes](https://github.com/felipexxxxx/felipexxxxx/tree/main/demos/healthsys)
+
 ## O que esta nesta base
 
 - login
